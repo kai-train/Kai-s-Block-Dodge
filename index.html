@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Block Dodge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Block Dodge</h1>
+      <div class="hud">
+        <div class="stat">Score: <span id="score">0</span></div>
+        <div class="stat">Best: <span id="best">0</span></div>
+        <div class="stat">Streak: <span id="streak">x1</span></div>
+      </div>
+
+      <canvas id="game" width="720" height="720" aria-label="Game canvas"></canvas>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="restartBtn" class="btn" hidden>Restart</button>
+        <label class="toggle">
+          <input type="checkbox" id="touchToggle" />
+          <span>Touch controls</span>
+        </label>
+      </div>
+
+      <p class="help">Move with A/D or ←/→. Avoid the blocks. Space to pause.</p>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+  </html>
+
+
